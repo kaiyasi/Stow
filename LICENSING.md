@@ -1,6 +1,6 @@
 # Licensing
 
-From this revision onward, the copyright interests controlled by Kaiyasi / Zeng Eric / Serelix Studio in this project's first-party code are offered under the **KYL Open License, version 1.0**, in [LICENSE](LICENSE). This scope notice expressly applies that license to those files, except as stated below.
+From this revision onward, the copyright interests controlled by Kaiyasi / Zeng Eric / Serelix Studio in this project's first-party code are offered under the **Mozilla Public License Version 2.0 (MPL-2.0)**, in [LICENSE](LICENSE). This scope notice expressly applies that license to those files, except as stated below.
 
 Commercial use, sale, and internal business use are permitted. Distributed modifications of covered files must retain this license and include corresponding source.
 
@@ -10,6 +10,8 @@ Third-party dependencies, vendored code, assets, and contributions not controlle
 
 The previous revision was `c69d5481b44a15ab79b33d2484a4fa6a7aef4200`. Rights already granted for earlier versions remain unchanged. Existing releases are not retroactively relicensed.
 
-Previous top-level license texts are retained under `licenses/legacy/` as historical and attribution records, and as applicable notices for any portions still under those licenses. Their presence does not offer new KYL-covered changes under the earlier terms.
+Previous top-level license texts are retained under `licenses/legacy/` as historical and attribution records, and as applicable notices for any portions still under those licenses. Their presence does not offer new MPL-covered changes under the earlier terms.
 
-This is a custom license. It has not been approved by OSI. It permits commercial use while retaining file-level source-sharing obligations.
+Project copyright notices
+
+- Copyright (c) 2026 Kaiyasi

@@ -137,7 +137,7 @@ Never commit a production `.env` file to the canonical source repository.
 
 ## License
 
-STOW is released under the KYL Open License. See [LICENSE](LICENSE) for the full
+STOW is released under the MPL-2.0. See [LICENSE](LICENSE) for the full
 license text.
 
 
